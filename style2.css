@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,700&display=swap');
+
+/* ===== CSS Variables ===== */
+:root {
+  --Red-400: hsl(7, 99%, 70%);
+  --Yellow-500: hsl(51, 100%, 49%);
+  --Green-800: hsl(167, 40%, 24%);
+  --Blue-800: hsl(198, 62%, 26%);
+  --Green-500: hsl(167, 34%, 41%);
+  --Grey-950: hsl(212, 27%, 19%);
+  --Grey-600: hsl(213, 9%, 39%);
+  --Grey-550: hsl(232, 10%, 55%);
+  --Grey-400: hsl(210, 4%, 67%);
+  --White: hsl(0, 100%, 100%);
+}
+
+/* ===== Hero ===== */
+.hero-container {
+  background-image: url('./images/desktop/image-header.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* .hero-title {
+  color: var(--white);
+  font-family: 'Fraunces', serif;
+} */
+
+/* ===== Nav ===== */
+.nav-link {
+  text-decoration: none;
+  color: var(--white);
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+}
+
+.contact-btn {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Fraunces', serif;
+  background-color: var(--white);
+  border-radius: 20px;
+  width: 100px;
+  text-align: center;
+  padding: 10px;
+  text-transform: uppercase;
+}
+
+/* ===== Section Typography ===== */
+.section-title {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  color: var(--grey-950);
+}
+
+.section-body {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  color: var(--grey-600);
+  max-width: 24rem;
+}
+
+/* ===== Learn More Buttons ===== */
+.btn-yellow {
+  position: relative;
+  font-family: 'Fraunces', serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--grey-950);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-yellow::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 110px;
+  height: 8px;
+  background-color: var(--yellow-custom);
+  z-index: -1;
+  opacity: 0.6;
+  border-radius: 5px;
+}
+
+.btn-red {
+  position: relative;
+  font-family: 'Fraunces', serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--grey-950);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-red::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 110px;
+  height: 8px;
+  background-color: var(--red-custom);
+  z-index: -1;
+  opacity: 0.6;
+  border-radius: 5px;
+}
+
+/* ===== Service Section ===== */
+.graphic-design {
+  background-image: url('./images/desktop/image-graphic-design.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.photography {
+  background-image: url('./images/desktop/image-photography.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.service-title-green {
+  font-family: 'Fraunces', serif;
+  color: var(--green-dark);
+}
+
+.service-body-green {
+  font-family: 'Barlow', sans-serif;
+  color: var(--green-dark);
+}
+
+.service-title-blue {
+  font-family: 'Fraunces', serif;
+  color: var(--blue-dark);
+}
+
+.service-body-blue {
+  font-family: 'Barlow', sans-serif;
+  color: var(--blue-dark);
+}
+
+/* ===== Testimonials ===== */
+.testimonial-heading {
+  font-family: 'Fraunces', serif;
+  color: var(--grey-400);
+}
+
+.testimonial-body {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  color: var(--grey-600);
+}
+
+.testimonial-name {
+  font-family: 'Fraunces', serif;
+  color: var(--grey-950);
+}
+
+.testimonial-role {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 600;
+  color: var(--grey-550);
+}
+
+/* ===== Footer ===== */
+.footer {
+  background-color: var(--green-mid);
+}
+
+.footer-logo {
+  text-decoration: none;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.footer-link {
+  text-decoration: none;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  color: var(--green-dark);
+}

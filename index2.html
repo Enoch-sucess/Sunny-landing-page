@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunnyside</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <main>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero-container flex flex-col items-center min-h-screen p-[10px]">
+
+      <!-- Nav -->
+      <nav class="flex items-center justify-between w-full px-5 py-5">
+        <img src="./images/logo.svg" alt="Sunnyside logo">
+        <div class="flex items-center gap-5">
+          <ul class="hidden sm:flex gap-6">
+            <li><a href="" class="nav-link">About</a></li>
+            <li><a href="" class="nav-link">Services</a></li>
+            <li><a href="" class="nav-link">Projects</a></li>
+          </ul>
+          <a href="#" class="contact-btn">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Hero Content -->
+      <div class="flex flex-col items-center gap-8 mt-24">
+        <h1 class="text-[color:var(--white)] [font-family:'Fraunces'] text-4xl sm:text-[45px] uppercase text-center tracking-[10px]">We are creatives</h1>
+        <img src="./images/icon-arrow-down.svg" alt="Arrow down" class="w-[30px]">
+      </div>
+    </section>
+
+    <!-- ===== Brand Section ===== -->
+    <section class="w-full flex flex-col sm:flex-row items-center">
+
+      <!-- Content -->
+      <div class="flex-1 order-2 sm:order-1">
+        <div class="flex flex-col px-6 py-10 sm:px-24 text-center sm:text-left">
+          <h2 class="section-title text-[32px] sm:text-[48px] leading-tight mb-7">Transform your <br> brand</h2>
+          <p class="section-body text-sm sm:text-base leading-relaxed mb-8 mx-auto sm:mx-0">
+            We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling visuals that do most of the marketing for you.
+          </p>
+          <a class="btn-yellow mx-auto sm:mx-0" href="#">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Image -->
+      <div class="flex-1 order-1 sm:order-2">
+        <img src="./images/desktop/image-transform.jpg" alt="Transform" class="w-full h-auto block">
+      </div>
+    </section>
+
+    <!-- ===== Audience Section ===== -->
+    <section class="w-full flex flex-col sm:flex-row items-center">
+
+      <!-- Image -->
+      <div class="flex-1">
+        <img src="./images/desktop/image-stand-out.jpg" alt="Stand out" class="w-full h-auto block">
+      </div>
+
+      <!-- Content -->
+      <div class="flex-1">
+        <div class="flex flex-col px-6 py-10 sm:px-24 text-center sm:text-left">
+          <h2 class="section-title text-[32px] sm:text-[48px] leading-tight mb-7">Stand out to the right audience</h2>
+          <p class="section-body text-sm sm:text-base leading-relaxed mb-8 mx-auto sm:mx-0">
+            Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we'll build and extend your brand in digital places.
+          </p>
+          <a class="btn-red mx-auto sm:mx-0" href="#">Learn More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Service Section ===== -->
+    <section class="flex flex-col sm:flex-row w-full">
+
+      <!-- Graphic Design -->
+      <div class="graphic-design flex-1 min-h-[500px] sm:min-h-[600px] flex flex-col justify-end items-center text-center px-6 py-12">
+        <div class="max-w-[350px]">
+          <h2 class="service-title-green text-[28px] mb-6">Graphic Design</h2>
+          <p class="service-body-green text-base leading-7">Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients' attention.</p>
+        </div>
+      </div>
+
+      <!-- Photography -->
+      <div class="photography flex-1 min-h-[500px] sm:min-h-[600px] flex flex-col justify-end items-center text-center px-6 py-12">
+        <div class="max-w-[350px]">
+          <h2 class="service-title-blue text-[28px] mb-6">Photography</h2>
+          <p class="service-body-blue text-base leading-7">Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials Section ===== -->
+    <section class="flex flex-col items-center justify-center px-5 py-16 sm:py-24 gap-5">
+      <h2 class="testimonial-heading uppercase text-[18px] tracking-[5px] mb-5">Client Testimonials</h2>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-10">
+
+        <div class="flex flex-col items-center text-center px-5 max-w-xs">
+          <img src="./images/image-emily.jpg" alt="Emily" class="w-[72px] h-[72px] rounded-full mb-8">
+          <p class="testimonial-body text-sm sm:text-base leading-relaxed">We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p>
+          <div class="pt-12">
+            <h3 class="testimonial-name">Emily R.</h3>
+            <p class="testimonial-role text-sm mt-1">Marketing Director</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-center text-center px-5 max-w-xs">
+          <img src="./images/image-thomas.jpg" alt="Thomas" class="w-[72px] h-[72px] rounded-full mb-8">
+          <p class="testimonial-body text-sm sm:text-base leading-relaxed">Sunnyside's enthusiasm coupled with their keen interest in our brand's success made it a satisfying and enjoyable experience.</p>
+          <div class="pt-12">
+            <h3 class="testimonial-name">Thomas S.</h3>
+            <p class="testimonial-role text-sm mt-1">Chief Operating Officer</p>
+          </div>
+        </div>
+
+        <div class="flex flex-col items-center text-center px-5 max-w-xs">
+          <img src="./images/image-jennie.jpg" alt="Jennie" class="w-[72px] h-[72px] rounded-full mb-8">
+          <p class="testimonial-body text-sm sm:text-base leading-relaxed">Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
+          <div class="pt-12">
+            <h3 class="testimonial-name">Jennie F.</h3>
+            <p class="testimonial-role text-sm mt-1">Business Owner</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Gallery Section ===== -->
+    <section class="flex flex-wrap w-full">
+      <img src="./images/desktop/image-gallery-milkbottles.jpg" alt="Milk bottles" class="w-1/2 sm:w-1/4 block">
+      <img src="./images/desktop/image-gallery-orange.jpg" alt="Orange" class="w-1/2 sm:w-1/4 block">
+      <img src="./images/desktop/image-gallery-cone.jpg" alt="Cone" class="w-1/2 sm:w-1/4 block">
+      <img src="./images/desktop/image-gallery-sugarcubes.jpg" alt="Sugar cubes" class="w-1/2 sm:w-1/4 block">
+    </section>
+
+    <!-- ===== Footer Section ===== -->
+    <footer class="footer flex flex-col items-center gap-24 py-12 px-5 text-center">
+      <div class="flex flex-col items-center gap-6">
+        <a href="#" class="footer-logo text-3xl">sunnyside</a>
+        <ul class="flex flex-col sm:flex-row items-center gap-4 sm:gap-8 text-[17px]">
+          <li class="list-none"><a href="" class="footer-link">About</a></li>
+          <li class="list-none"><a href="" class="footer-link">Services</a></li>
+          <li class="list-none"><a href="" class="footer-link">Projects</a></li>
+        </ul>
+      </div>
+      <div class="flex items-center gap-6">
+        <img src="./images/icon-facebook.svg" alt="Facebook">
+        <img src="./images/icon-instagram.svg" alt="Instagram">
+        <img src="./images/icon-pinterest.svg" alt="Pinterest">
+        <img src="./images/icon-twitter.svg" alt="Twitter">
+      </div>
+    </footer>
+
+  </main>
+</body>
+</html>
