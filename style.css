@@ -1,0 +1,463 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Red-400: hsl(7, 99%, 70%);
+  --Yellow-500: hsl(51, 100%, 49%);
+  --Green-800: hsl(167, 40%, 24%);
+  --Blue-800: hsl(198, 62%, 26%);
+  --Green-500: hsl(167, 34%, 41%);
+  --Grey-950: hsl(212, 27%, 19%);
+  --Grey-600: hsl(213, 9%, 39%);
+  --Grey-550: hsl(232, 10%, 55%);
+  --Grey-400: hsl(210, 4%, 67%);
+  --White: hsl(0, 100%, 100%);
+}
+
+/* =====Hero Background===== */
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  background-image: url(./images/desktop/image-header.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* =====Nav Styling==== */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 20px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links ul {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links ul li {
+  list-style: none;
+}
+
+.nav-links ul li a {
+  text-decoration: none;
+  color: var(--White);
+  font-family: "Barlow";
+  font-weight: 600;
+}
+
+.contact-btn {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Fraunces";
+  border: 1px solid var(--White);
+  padding: 10px;
+  background-color: var(--White);
+  border-radius: 20px;
+  width: 100px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* =====Hero content Styling===== */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-top: 95px;
+}
+
+.hero-content h1 {
+  color: var(--White);
+  font-family: "Fraunces";
+  font-size: 45px;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+}
+
+.hero-content img {
+  width: 30px;
+}
+
+.brand {
+  width: 100%;
+  display: flex;  
+  align-items: center;
+}
+
+.brand-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.middle {
+  display: flex;
+  flex-direction: column;
+  padding: 40px 100px;
+}
+
+.brand-content h2 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  font-family: "Fraunces";
+  color: var(--Grey-950);
+}
+
+.brand-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 400px;
+  color: var(--Grey-600);
+  font-family: "Barlow";
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.brand-img {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.brand-img img {
+  width: 100%;
+  height: auto;
+}
+
+.brand-btn {
+  font-family: "Fraunces";
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--Grey-950);
+  text-decoration: none;
+  position: relative;
+  display: inline-block;
+}
+
+.brand-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: var(--Yellow-500);
+  z-index: -1;
+  opacity: 0.6;
+  width: 110px;
+  border-radius: 5px;
+}
+
+.audience {
+ width: 100%;
+ display: flex;
+ align-items: center; 
+}
+
+.audience-img {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.audience-img img {
+  width: 100%;
+  height: auto;
+}
+
+.audience-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.audience-content h2 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  font-family: "Fraunces";
+  color: var(--Grey-950);
+}
+
+.audience-content p {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 400px;
+  color: var(--Grey-600);
+  font-family: "Barlow";
+  font-weight: 600;
+  margin-bottom: 35px; 
+}
+
+.audience-btn {
+ font-family: "Fraunces";
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--Grey-950);
+  text-decoration: none;
+  position: relative;
+  display: inline-block; 
+}
+
+.audience-btn::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: var(--Red-400);
+  z-index: -1;
+  opacity: 0.6;
+  width: 110px;
+  border-radius: 5px;
+}
+
+.service {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+
+}
+
+.service div {
+  flex: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 500px;
+  height: 600px;
+}
+
+.graphic-design {
+  background-image: url(./images/desktop/image-graphic-design.jpg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.photography {
+  background-image: url(./images/desktop/image-photography.jpg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+/* .graphic-design{
+  background-image: url(./images/desktop/image-graphic-design.jpg);
+}
+.photography {
+  background-image: url(./images/desktop/image-photography.jpg);
+}
+.graphic-design,
+.photography {
+  flex: 1;
+  min-height: 600px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+
+  text-align: center;
+  padding-bottom: 50px;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} */
+
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: absolute;
+  bottom: -370px;
+}
+
+/* .bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+} */
+
+.bottom h2 {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 30px;
+  font-family: "Fraunces";
+  color: var(--Grey-950);
+}
+
+.bottom p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--Grey-600);
+  font-family: "Barlow";
+  font-weight: 600;
+}
+
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px;
+  gap: 20px;
+}
+
+.testimonial-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.testimonial-h2 {
+  font-family: "Fraunces";
+  color: var(--Grey-400);
+  text-transform: uppercase;
+  font-size: 18px;
+  letter-spacing: 5px;
+  margin-bottom: 20px;
+}
+
+.testimonial img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 30px;
+}
+
+.testimonial p {
+  color: var(--Grey-600);
+  font-family: "Barlow";
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.testimonial-names {
+  padding-top: 60px;
+}
+
+.testimonial-names h3 {
+  font-family: "Fraunces";
+  color: var(--Grey-950);
+}
+
+.testimonial-names p {
+  color: var(--Grey-550);
+}
+
+.gallery {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.gallery img {
+  width: 25%;
+  display: block;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--Green-500);
+  gap: 100px;
+  padding: 50px;
+}
+
+.footer-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.footer-logo a {
+  text-decoration: none;
+  font-size: 30px;
+  font-family: "Barlow";
+  font-weight: 700;
+  color: var(--Green-800);
+}
+
+.footer-navlinks ul {
+  display: flex;
+  align-items: center;
+  font-size: 17px;
+  gap: 35px;
+}
+
+.footer-navlinks ul li {
+  list-style: none;
+}
+
+.footer-navlinks ul li a {
+ text-decoration: none;
+  color: var(--Green-800);
+  font-family: "Fraunces";
+  font-weight: 600; 
+}
+
+.social-icons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+img {
+  display: block;
+}
